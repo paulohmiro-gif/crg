@@ -1,5 +1,5 @@
 /* Keeps the guide on the device. Serves the saved copy first, always, and looks for updates in the background. */
-const BUILD = "20261230061807", SHELL = "shell-" + BUILD, GUIDE = "guide";
+const BUILD = "20261230150554", SHELL = "shell-" + BUILD, GUIDE = "guide";
 const BASE = self.registration.scope;
 const FILES = ["", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png", "guide.bin", "version.json"];
 
